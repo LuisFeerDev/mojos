@@ -1,0 +1,26 @@
+{
+    "version": 1,
+    "providers": [
+        {
+            "id": "Emb",
+            "name": "Servidor 1",
+            "file": "providers/emb.js",
+            "version": 1,
+            "enabled": true
+        },
+        {
+            "id": "Cva",
+            "name": "Servidor 2",
+            "file": "providers/cva.js",
+            "version": 1,
+            "enabled": true
+        },
+        {
+            "id": "Lam",
+            "name": "Servidor 3",
+            "file": "providers/lam.js",
+            "version": 1,
+            "enabled": true
+        }
+    ]
+}
